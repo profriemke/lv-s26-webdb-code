@@ -1,2 +1,3 @@
-# lv-s26-webdb-code
+# Code zur Lehrveranstaltung Webtechnologien & Datenbanken
+im Sommersemester 2026
 
